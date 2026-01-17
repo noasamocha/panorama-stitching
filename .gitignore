@@ -4,13 +4,6 @@
 
 # Output files
 *.jpg
-panorama_output.*
-
-# Directories
-new_input/
-results/
-Example Outputs*/
-Exercise Inputs*/
 
 # macOS
 .DS_Store
@@ -18,8 +11,3 @@ Exercise Inputs*/
 # Python
 __pycache__/
 *.pyc
-
-# Temp files
-tmp.py
-output.py
-great_non_api_ex4.py
