@@ -1,0 +1,25 @@
+# Videos
+*.mp4
+*.tar
+
+# Output files
+*.jpg
+panorama_output.*
+
+# Directories
+new_input/
+results/
+Example Outputs*/
+Exercise Inputs*/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp files
+tmp.py
+output.py
+great_non_api_ex4.py

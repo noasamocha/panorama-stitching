@@ -35,7 +35,7 @@ def generate_panorama(input_frames_path: str, n_out_frames: int) -> List[PIL.Ima
 ### 1. Extract frames from video
 
 ```bash
-python split_into_frames.py
+python split_into_frames.py <video_path> <output_dir>
 ```
 
 ### 2. Generate panorama

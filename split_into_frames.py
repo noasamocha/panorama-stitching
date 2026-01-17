@@ -63,4 +63,11 @@ def extract_frames_from_video(video_path: str, output_dir: str) -> int:
     return frame_count
 
 if __name__ == "__main__":
-    extract_frames_from_video("/Users/noasamocha/Workspace/image_processing/ex4/Exercise Inputs-20251221/Shinkansen.mp4", "/Users/noasamocha/Workspace/image_processing/ex4/new_input/Shinkansen")
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Extract frames from a video file")
+    parser.add_argument("video_path", help="Path to the input video file")
+    parser.add_argument("output_dir", help="Directory where frames will be saved")
+    args = parser.parse_args()
+
+    extract_frames_from_video(args.video_path, args.output_dir)
