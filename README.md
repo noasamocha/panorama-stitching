@@ -1,6 +1,6 @@
 # Stereo Mosaicing - Panorama Stitching
 
-Implementation of the Stereo Mosaicing algorithm for Image Processing course (67829) Exercise 4.
+Implementation of the Stereo Mosaicing algorithm for Image Processing course (67829).
 
 Takes a video scanning a scene (left-to-right camera motion) and generates a sequence of panorama frames with changing viewpoints.
 
